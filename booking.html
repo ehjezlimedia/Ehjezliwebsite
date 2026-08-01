@@ -57,6 +57,12 @@ nav{
   grid-template-columns:1fr 420px;
   min-height:calc(100vh - 68px);
 }
+.page-grid.confirm-active{
+  grid-template-columns:1fr;
+}
+.page-grid.confirm-active .side-panel{
+  display:none;
+}
 
 /* SIDE PANEL */
 .side-panel{
@@ -662,6 +668,8 @@ fbq('track', 'PageView');
     document.querySelector('[data-view="form"]').style.display='none';
     var c=document.querySelector('[data-view="confirm"]');
     c.style.display='flex';
+    var grid=document.querySelector('.page-grid');
+    if(grid)grid.classList.add('confirm-active');
     paintProgress();
     window.scrollTo({top:0,behavior:'smooth'});
   }
