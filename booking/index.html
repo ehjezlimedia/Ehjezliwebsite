@@ -2,700 +2,665 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>إحجزلي — احجز استشارتك المجانية</title>
-<link rel="icon" type="image/png" href="../assets/ehjezli-logo.png">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<style>/* arabic */
-@font-face {
-  font-family: 'Cairo';
-  font-style: normal;
-  font-weight: 300;
-  font-display: swap;
-  src: url("assets/fonts/cairo-arabic.woff2") format('woff2');
-  unicode-range: U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC4, U+10EFC-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
-}
-/* latin-ext */
-@font-face {
-  font-family: 'Cairo';
-  font-style: normal;
-  font-weight: 300;
-  font-display: swap;
-  src: url("assets/fonts/cairo-latin-ext.woff2") format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-/* latin */
-@font-face {
-  font-family: 'Cairo';
-  font-style: normal;
-  font-weight: 300;
-  font-display: swap;
-  src: url("assets/fonts/cairo-latin.woff2") format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-/* arabic */
-@font-face {
-  font-family: 'Cairo';
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url("assets/fonts/cairo-arabic.woff2") format('woff2');
-  unicode-range: U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC4, U+10EFC-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
-}
-/* latin-ext */
-@font-face {
-  font-family: 'Cairo';
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url("assets/fonts/cairo-latin-ext.woff2") format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-/* latin */
-@font-face {
-  font-family: 'Cairo';
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url("assets/fonts/cairo-latin.woff2") format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-/* arabic */
-@font-face {
-  font-family: 'Cairo';
-  font-style: normal;
-  font-weight: 600;
-  font-display: swap;
-  src: url("assets/fonts/cairo-arabic.woff2") format('woff2');
-  unicode-range: U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC4, U+10EFC-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
-}
-/* latin-ext */
-@font-face {
-  font-family: 'Cairo';
-  font-style: normal;
-  font-weight: 600;
-  font-display: swap;
-  src: url("assets/fonts/cairo-latin-ext.woff2") format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-/* latin */
-@font-face {
-  font-family: 'Cairo';
-  font-style: normal;
-  font-weight: 600;
-  font-display: swap;
-  src: url("assets/fonts/cairo-latin.woff2") format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-/* arabic */
-@font-face {
-  font-family: 'Cairo';
-  font-style: normal;
-  font-weight: 700;
-  font-display: swap;
-  src: url("assets/fonts/cairo-arabic.woff2") format('woff2');
-  unicode-range: U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC4, U+10EFC-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
-}
-/* latin-ext */
-@font-face {
-  font-family: 'Cairo';
-  font-style: normal;
-  font-weight: 700;
-  font-display: swap;
-  src: url("assets/fonts/cairo-latin-ext.woff2") format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-/* latin */
-@font-face {
-  font-family: 'Cairo';
-  font-style: normal;
-  font-weight: 700;
-  font-display: swap;
-  src: url("assets/fonts/cairo-latin.woff2") format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-/* arabic */
-@font-face {
-  font-family: 'Cairo';
-  font-style: normal;
-  font-weight: 800;
-  font-display: swap;
-  src: url("assets/fonts/cairo-arabic.woff2") format('woff2');
-  unicode-range: U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC4, U+10EFC-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
-}
-/* latin-ext */
-@font-face {
-  font-family: 'Cairo';
-  font-style: normal;
-  font-weight: 800;
-  font-display: swap;
-  src: url("assets/fonts/cairo-latin-ext.woff2") format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-/* latin */
-@font-face {
-  font-family: 'Cairo';
-  font-style: normal;
-  font-weight: 800;
-  font-display: swap;
-  src: url("assets/fonts/cairo-latin.woff2") format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-/* arabic */
-@font-face {
-  font-family: 'Cairo';
-  font-style: normal;
-  font-weight: 900;
-  font-display: swap;
-  src: url("assets/fonts/cairo-arabic.woff2") format('woff2');
-  unicode-range: U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC4, U+10EFC-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
-}
-/* latin-ext */
-@font-face {
-  font-family: 'Cairo';
-  font-style: normal;
-  font-weight: 900;
-  font-display: swap;
-  src: url("assets/fonts/cairo-latin-ext.woff2") format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-/* latin */
-@font-face {
-  font-family: 'Cairo';
-  font-style: normal;
-  font-weight: 900;
-  font-display: swap;
-  src: url("assets/fonts/cairo-latin.woff2") format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
-html,body{margin:0;padding:0;background:#04111F;}
-*{box-sizing:border-box;}
-@keyframes stepIn{from{opacity:0;transform:translateX(-18px);}to{opacity:1;transform:translateX(0);}}
-@keyframes confirmPop{from{transform:scale(0);opacity:0;}to{transform:scale(1);opacity:1;}}
-@keyframes pulseDot{0%,100%{opacity:1;transform:scale(1);}50%{opacity:0.5;transform:scale(1.5);}}
-@keyframes floatBlobA{0%,100%{transform:translate(0,0) scale(1);}50%{transform:translate(40px,-30px) scale(1.12);}}
-@keyframes floatBlobB{0%,100%{transform:translate(0,0) scale(1);}50%{transform:translate(-50px,30px) scale(1.15);}}
-@keyframes shimmerBtn{0%{background-position:0% 50%;}100%{background-position:200% 50%;}}
-@keyframes glowPulse{0%,100%{box-shadow:0 6px 32px rgba(46,158,245,0.3);}50%{box-shadow:0 10px 46px rgba(46,158,245,0.55);}}
-@keyframes spinSlow{from{transform:rotate(0deg);}to{transform:rotate(360deg);}}
-</style>
-<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{
-  --pageGridCols:1fr 520px; --sideProofPad:64px 56px;
-  --sideProofBorder:1px solid rgba(46,158,245,0.18);
-  --formSidePad:64px 48px; --fieldRowCols:1fr 1fr;
+  --bg:#07090F; --surface:#0D1220; --surface2:#111827;
+  --border:rgba(46,158,245,0.12); --blue:#2E9EF5;
+  --blue-dim:rgba(46,158,245,0.12); --blue-glow:rgba(46,158,245,0.3);
+  --gold:#F5C842; --gold-dim:rgba(245,200,66,0.1);
+  --white:#FFFFFF; --gray:#8B95A8; --r:14px; --r-lg:20px;
 }
-@media (max-width:899px){
-  :root{
-    --pageGridCols:1fr; --sideProofPad:36px 22px;
-    --sideProofBorder:none; --formSidePad:36px 22px; --fieldRowCols:1fr;
+body{font-family:'Cairo',sans-serif;background:var(--bg);color:var(--white);line-height:1.6;min-height:100vh}
+
+/* NAV */
+nav{
+  position:sticky;top:0;z-index:100;
+  padding:0 clamp(16px,4vw,48px);height:60px;
+  display:flex;align-items:center;justify-content:space-between;
+  background:rgba(7,9,15,0.92);backdrop-filter:blur(20px);
+  border-bottom:1px solid var(--border);
+}
+.nav-logo{font-size:20px;font-weight:900;color:var(--white);text-decoration:none}
+.nav-logo span{color:var(--blue)}
+.nav-back{
+  display:flex;align-items:center;gap:6px;
+  font-size:13px;color:var(--gray);text-decoration:none;font-weight:600;
+  transition:color .2s;
+}
+.nav-back:hover{color:var(--white)}
+
+/* PROGRESS */
+.progress-wrap{
+  background:rgba(255,255,255,0.06);height:4px;
+  position:sticky;top:60px;z-index:99;
+}
+.progress-fill{
+  height:100%;width:16.6667%;
+  background:linear-gradient(90deg,var(--blue),var(--gold));
+  transition:width .4s ease;
+}
+.progress-label{
+  text-align:center;font-size:12px;font-weight:700;
+  color:var(--gray);padding:8px;letter-spacing:0.5px;
+  background:var(--bg);
+}
+
+/* LAYOUT */
+.page-grid{
+  display:grid;
+  grid-template-columns:1fr 420px;
+  min-height:calc(100vh - 68px);
+}
+
+/* SIDE PANEL */
+.side-panel{
+  background:var(--surface);
+  border-left:1px solid var(--border);
+  padding:clamp(32px,5vw,56px) clamp(24px,4vw,48px);
+  display:flex;flex-direction:column;justify-content:center;
+  position:sticky;top:68px;height:calc(100vh - 68px);
+  overflow-y:auto;
+}
+.side-label{
+  font-size:10px;font-weight:800;letter-spacing:2.5px;text-transform:uppercase;
+  color:var(--blue);margin-bottom:16px;
+  display:flex;align-items:center;gap:8px;
+}
+.side-label::before{content:'';width:20px;height:2px;background:var(--blue)}
+.side-title{font-size:clamp(20px,2.5vw,28px);font-weight:900;letter-spacing:-0.5px;margin-bottom:8px;line-height:1.2}
+.side-title span{color:var(--gold)}
+.side-sub{font-size:14px;color:var(--gray);line-height:1.8;margin-bottom:32px}
+
+.side-stats{display:flex;flex-direction:column;gap:16px;margin-bottom:32px}
+.side-stat{
+  display:flex;align-items:center;gap:16px;
+  background:var(--surface2);border:1px solid var(--border);
+  border-radius:var(--r);padding:16px 20px;
+}
+.side-stat-n{
+  font-size:28px;font-weight:900;letter-spacing:-1px;
+  background:linear-gradient(135deg,var(--blue),#88DAFF);
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
+  filter:drop-shadow(0 0 10px var(--blue-glow));
+  white-space:nowrap;
+}
+.side-stat-l{font-size:13px;color:var(--gray);font-weight:600;line-height:1.4}
+
+.side-warning{
+  background:rgba(245,200,66,0.06);border:1px solid rgba(245,200,66,0.2);
+  border-right:3px solid var(--gold);border-radius:var(--r);
+  padding:14px 16px;font-size:12px;color:var(--gray);line-height:1.6;
+}
+.side-warning strong{color:var(--gold);display:block;margin-bottom:4px;font-size:13px}
+
+/* FORM PANEL */
+.form-panel{
+  padding:clamp(32px,5vw,56px) clamp(20px,4vw,48px);
+  display:flex;flex-direction:column;justify-content:center;
+}
+
+/* STEP */
+.step-wrap{display:none}
+.step-wrap.active{display:flex;flex-direction:column;gap:24px}
+
+.step-header{}
+.step-eyebrow{
+  font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase;
+  color:var(--blue);margin-bottom:10px;
+}
+.step-title{font-size:clamp(18px,2.5vw,24px);font-weight:900;letter-spacing:-0.3px;margin-bottom:6px}
+.step-sub{font-size:13px;color:var(--gray)}
+
+/* OPTIONS */
+.options-grid{display:flex;flex-direction:column;gap:10px}
+.option-card{
+  display:flex;align-items:center;gap:14px;
+  background:rgba(255,255,255,0.025);border:1px solid rgba(46,158,245,0.18);
+  border-radius:var(--r);padding:14px 18px;cursor:pointer;
+  transition:all .15s;
+}
+.option-card:hover{background:rgba(46,158,245,0.06);border-color:rgba(46,158,245,0.35)}
+.option-icon{font-size:22px;flex-shrink:0;width:36px;text-align:center}
+.option-label{font-size:15px;font-weight:700;flex:1}
+.option-check{
+  width:22px;height:22px;border-radius:50%;
+  border:2px solid rgba(46,158,245,0.3);background:transparent;
+  flex-shrink:0;display:flex;align-items:center;justify-content:center;
+  font-size:12px;font-weight:900;transition:all .15s;
+}
+.option-card[data-multi] .option-check{border-radius:6px}
+.option-card.selected{
+  background:rgba(46,158,245,0.1);border-color:var(--blue);
+}
+.option-card.selected .option-check{
+  background:var(--blue);border-color:var(--blue);color:#fff;
+}
+.option-card.selected .option-check::after{content:'✓'}
+
+/* CITY CHIPS */
+.city-section{margin-bottom:16px}
+.city-country{font-size:12px;font-weight:800;color:var(--gray);letter-spacing:1px;margin-bottom:8px}
+.city-chips{display:flex;flex-wrap:wrap;gap:8px}
+.city-chip{
+  background:rgba(255,255,255,0.04);border:1px solid rgba(46,158,245,0.18);
+  border-radius:100px;padding:6px 16px;font-size:13px;font-weight:600;
+  cursor:pointer;transition:all .15s;color:var(--gray);
+}
+.city-chip:hover{border-color:rgba(46,158,245,0.4);color:var(--white)}
+.city-chip.selected{background:var(--blue);border-color:var(--blue);color:#fff;font-weight:800}
+
+/* TEXT INPUTS */
+.field-group{display:flex;flex-direction:column;gap:14px}
+.field{display:flex;flex-direction:column;gap:6px}
+.field label{font-size:13px;font-weight:700;color:var(--gray)}
+.field input,.field textarea{
+  background:var(--surface);border:1px solid rgba(255,255,255,0.1);
+  border-radius:10px;padding:12px 16px;
+  font-family:'Cairo',sans-serif;font-size:15px;font-weight:600;color:var(--white);
+  transition:border-color .2s,box-shadow .2s;outline:none;width:100%;
+}
+.field input::placeholder,.field textarea::placeholder{color:rgba(139,149,168,0.5);font-weight:400}
+.field input:focus,.field textarea:focus{
+  border-color:var(--blue);box-shadow:0 0 0 3px var(--blue-dim);
+}
+.field textarea{resize:vertical;min-height:80px}
+.field-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+
+/* BUTTONS */
+.btn-next{
+  display:flex;align-items:center;justify-content:center;gap:10px;
+  background:linear-gradient(135deg,var(--blue),#1a7fd4);
+  color:#fff;border:none;border-radius:12px;padding:14px 28px;
+  font-family:'Cairo',sans-serif;font-size:16px;font-weight:800;
+  cursor:pointer;transition:all .2s;width:100%;
+  box-shadow:0 0 30px rgba(46,158,245,0.25);
+}
+.btn-next:hover:not(:disabled){transform:translateY(-2px);box-shadow:0 0 50px rgba(46,158,245,0.4)}
+.btn-next:disabled{opacity:.4;cursor:not-allowed;transform:none;box-shadow:none}
+
+.btn-submit{
+  display:flex;align-items:center;justify-content:center;gap:10px;
+  background:linear-gradient(135deg,#F5C842,#e6a800);
+  color:#000;border:none;border-radius:12px;padding:16px 28px;
+  font-family:'Cairo',sans-serif;font-size:16px;font-weight:900;
+  cursor:pointer;transition:all .2s;width:100%;
+  box-shadow:0 0 30px rgba(245,200,66,0.25);
+}
+.btn-submit:hover:not(:disabled){transform:translateY(-2px);box-shadow:0 0 50px rgba(245,200,66,0.4)}
+.btn-submit:disabled{opacity:.4;cursor:not-allowed;transform:none}
+
+.btn-back{
+  display:flex;align-items:center;justify-content:center;gap:6px;
+  background:none;border:1px solid var(--border);border-radius:10px;
+  padding:10px 20px;font-family:'Cairo',sans-serif;font-size:13px;
+  font-weight:700;color:var(--gray);cursor:pointer;transition:all .2s;width:100%;
+}
+.btn-back:hover{border-color:rgba(255,255,255,0.2);color:var(--white)}
+
+.btn-row{display:flex;flex-direction:column;gap:10px}
+.privacy-note{font-size:11px;color:var(--gray);text-align:center;line-height:1.6}
+
+/* CONFIRMATION */
+.confirm-wrap{
+  display:none;flex-direction:column;align-items:center;
+  text-align:center;gap:24px;padding:20px 0;
+}
+.confirm-check{
+  width:80px;height:80px;border-radius:50%;
+  background:rgba(46,158,245,0.1);border:2px solid var(--blue);
+  display:flex;align-items:center;justify-content:center;
+  font-size:36px;
+}
+.confirm-title{font-size:clamp(24px,3vw,36px);font-weight:900;letter-spacing:-0.5px}
+.confirm-title span{color:var(--gold)}
+.confirm-sub{font-size:15px;color:var(--gray);line-height:1.8;max-width:400px}
+
+.confirm-steps{display:flex;flex-direction:column;gap:12px;width:100%;max-width:440px}
+.confirm-step{
+  display:flex;align-items:flex-start;gap:16px;
+  background:var(--surface);border:1px solid var(--border);
+  border-radius:var(--r);padding:16px 20px;text-align:right;
+}
+.confirm-step-num{
+  width:32px;height:32px;border-radius:50%;
+  background:var(--blue-dim);border:1px solid rgba(46,158,245,0.25);
+  display:flex;align-items:center;justify-content:center;
+  font-size:13px;font-weight:900;color:var(--blue);flex-shrink:0;
+}
+.confirm-step-title{font-size:14px;font-weight:800;margin-bottom:3px}
+.confirm-step-text{font-size:12px;color:var(--gray);line-height:1.6}
+
+.btn-calendar{
+  display:flex;align-items:center;justify-content:center;gap:10px;
+  background:linear-gradient(135deg,var(--blue),#1a7fd4);
+  color:#fff;text-decoration:none;border-radius:12px;padding:16px 32px;
+  font-family:'Cairo',sans-serif;font-size:16px;font-weight:800;
+  box-shadow:0 0 30px rgba(46,158,245,0.3);transition:all .2s;
+}
+.btn-calendar:hover{transform:translateY(-2px);box-shadow:0 0 50px rgba(46,158,245,0.45)}
+.confirm-hint{font-size:12px;color:var(--gray)}
+
+/* RESPONSIVE */
+@media(max-width:860px){
+  .page-grid{grid-template-columns:1fr}
+  .side-panel{
+    position:static;height:auto;
+    border-left:none;border-bottom:1px solid var(--border);
+    padding:32px 20px;
   }
+  .side-stats{flex-direction:row;flex-wrap:wrap}
+  .side-stat{flex:1;min-width:140px}
+  .field-row{grid-template-columns:1fr}
+}
+@media(max-width:480px){
+  .side-stats{flex-direction:column}
 }
 </style>
-
-<!-- Meta Pixel Code -->
+<!-- Meta Pixel -->
 <script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
 fbq('init', '1017100406597504');
 fbq('track', 'PageView');
-fbq('track', 'ViewContent', {content_name: 'Booking Form'});
 </script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1017100406597504&ev=PageView&noscript=1"
-/></noscript>
-<!-- End Meta Pixel Code -->
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1017100406597504&ev=PageView&noscript=1"/></noscript>
 </head>
 <body>
-<div dir="rtl" style="direction:rtl;font-family:'Cairo',sans-serif;background:#04111F;color:#fff;min-height:100vh;-webkit-font-smoothing:antialiased;position:relative;overflow-x:hidden;">
 
-  <!-- ambient glow blobs -->
-  <div style="position:fixed;top:-220px;right:-160px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(46,158,245,0.16),transparent 70%);filter:blur(30px);z-index:0;animation:floatBlobA 16s ease-in-out infinite;pointer-events:none;"></div>
-  <div style="position:fixed;bottom:-260px;left:-180px;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,rgba(26,126,212,0.14),transparent 70%);filter:blur(30px);z-index:0;animation:floatBlobB 19s ease-in-out infinite;pointer-events:none;"></div>
+<!-- NAV -->
+<nav>
+  <a class="nav-logo" href="/">إحجز<span>لي</span></a>
+  <a class="nav-back" href="/">← العودة للرئيسية</a>
+</nav>
 
-  <!-- TOP PROGRESS BAR -->
-  <div style="position:fixed;top:0;left:0;right:0;z-index:200;background:rgba(4,17,31,0.92);backdrop-filter:blur(12px);border-bottom:1px solid rgba(46,158,245,0.18);padding:12px 16px;display:flex;align-items:center;gap:12px;">
-    <a href="../index.html" style="display:flex;align-items:center;gap:8px;font-weight:800;font-size:15px;text-decoration:none;color:#fff;white-space:nowrap;">
-      <img src="../assets/ehjezli-logo.png" alt="إحجزلي" style="width:28px;height:28px;border-radius:8px;">
-      إحجزلي
-    </a>
-    <div style="flex:1;height:5px;background:rgba(255,255,255,0.08);border-radius:10px;overflow:hidden;">
-      <div style="height:100%;border-radius:10px;background:linear-gradient(90deg,#1A7ED4,#2E9EF5);transition:width 0.5s cubic-bezier(.4,0,.2,1);box-shadow:0 0 10px rgba(46,158,245,0.5);width:16.6667%;" data-progress></div>
+<!-- PROGRESS -->
+<div class="progress-wrap">
+  <div class="progress-fill" data-progress></div>
+</div>
+<div class="progress-label" data-progress-label>الخطوة 1 من 6</div>
+
+<!-- LAYOUT -->
+<div class="page-grid">
+
+  <!-- SIDE PANEL -->
+  <div class="side-panel">
+    <div class="side-label">لماذا إحجزلي</div>
+    <h2 class="side-title"><span>30 يوم تجربة مجانية</span>،<span style="display:block;margin-top:10px;color:var(--white)">نبني لك نظام متكامل لجذب المرضى</span></h2>
+    <p class="side-sub">بمجرد إرسال معلوماتك، ستحجز مكالمة معنا نشرح لك فيها خدماتنا بالتفصيل وكيف نعمل معاً — وتبدأ تجربتك المجانية لمدة 30 يوماً مع نظامنا بالكامل.</p>
+
+    <div class="side-stats">
+      <div class="side-stat">
+        <div class="side-stat-n">3.2×</div>
+        <div class="side-stat-l">مضاعفة الإيرادات في 60 يوماً</div>
+      </div>
+      <div class="side-stat">
+        <div class="side-stat-n">72%</div>
+        <div class="side-stat-l">نسبة حضور المرضى</div>
+      </div>
     </div>
-    <div style="font-size:12px;font-weight:700;color:#7A9AB5;white-space:nowrap;" data-progress-label>الخطوة 1 من 6</div>
+
+
   </div>
 
-  <!-- MAIN GRID -->
-  <div data-view="form">
-  <div style="min-height:100vh;display:grid;grid-template-columns:var(--pageGridCols);padding-top:70px;position:relative;z-index:1;">
+  <!-- FORM PANEL -->
+  <div class="form-panel" id="form-panel">
 
-    <!-- LEFT: SOCIAL PROOF -->
-    <div style="background:#071828;padding:var(--sideProofPad);border-left:var(--sideProofBorder);display:flex;flex-direction:column;justify-content:center;">
-      <div style="display:flex;align-items:center;gap:8px;font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:#2E9EF5;margin-bottom:28px;">
-        <span style="width:20px;height:1px;background:#2E9EF5;"></span>لماذا إحجزلي
-      </div>
-      <h2 style="font-size:clamp(28px,3.5vw,42px);font-weight:900;line-height:1.2;margin:0 0 12px;">جرّب <span style="color:#2E9EF5;">30 يوماً مجاناً</span> —<br>مرضى حقيقيون أو لا تدفع شيئاً</h2>
-      <p style="font-size:16px;color:#7A9AB5;line-height:1.8;margin:0 0 40px;font-weight:500;">
-        بمجرد إرسال معلوماتك، <strong style="color:#fff;">ستحجز مكالمة معنا</strong>
-        نشرح لك فيها خدماتنا بالتفصيل وكيف نعمل معاً —
-        <strong style="color:#fff;">وتبدأ تجربتك المجانية لمدة 30 يوماً</strong> مع نظامنا بالكامل.
-      </p>
-
-      <div style="display:flex;flex-direction:column;gap:14px;margin-bottom:40px;">
-        <div style="display:flex;align-items:flex-start;gap:14px;background:rgba(255,255,255,0.03);border:1px solid rgba(46,158,245,0.18);border-radius:14px;padding:16px 18px;">
-          <div style="font-size:26px;font-weight:900;color:#2E9EF5;line-height:1;flex-shrink:0;">3.2×</div>
-          <div style="font-size:13px;color:#7A9AB5;line-height:1.6;"><strong style="color:#fff;display:block;font-size:14px;">مضاعفة الإيرادات في 60 يوماً</strong></div>
-        </div>
-        <div style="display:flex;align-items:flex-start;gap:14px;background:rgba(255,255,255,0.03);border:1px solid rgba(46,158,245,0.18);border-radius:14px;padding:16px 18px;">
-          <div style="font-size:26px;font-weight:900;color:#2E9EF5;line-height:1;flex-shrink:0;">72%</div>
-          <div style="font-size:13px;color:#7A9AB5;line-height:1.6;"><strong style="color:#fff;display:block;font-size:14px;">نسبة حضور المرضى</strong></div>
-        </div>
-      </div>
-
-
-    </div>
-
-    <!-- RIGHT: FORM -->
-    <div id="form-panel" style="padding:var(--formSidePad);display:flex;flex-direction:column;justify-content:center;">
-
-      <div style="background:rgba(245,200,66,0.08);border:1px solid rgba(245,200,66,0.25);border-right:3px solid #F5C842;border-radius:10px;padding:14px 18px;margin-bottom:32px;font-size:13px;color:#F5C842;font-weight:700;line-height:1.6;">
-        ⚠️ <strong>تنبيه مهم:</strong>
-        <span style="color:rgba(245,200,66,0.7);font-weight:500;">هذا النظام مخصص فقط لعيادات الأسنان والتجميل الجادة في تحقيق نمو حقيقي في السعودية والإمارات. إذا كنت تبحث عن "تجربة سريعة" بلا التزام — هذا مو لك.</span>
-      </div>
+    <!-- FORM VIEW -->
+    <div data-view="form">
 
       <!-- STEP 1 -->
-      <div data-step="1" style="">
-      <div style="animation:stepIn 0.35s cubic-bezier(.4,0,.2,1) both;">
-        <div style="font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:#2E9EF5;margin-bottom:16px;">الخطوة 1 من 6</div>
-        <h3 style="font-size:clamp(22px,3vw,30px);font-weight:900;line-height:1.25;margin:0 0 8px;">ما نوع عيادتك أو مركزك؟</h3>
-        <p style="font-size:14px;color:#7A9AB5;margin:0 0 28px;line-height:1.7;">يمكنك اختيار أكثر من إجابة</p>
-        <div style="display:flex;flex-direction:column;gap:10px;">
-          
-            <div data-choice="clinicType" data-value="🦷 عيادة أسنان متخصصة" data-multi style="display:flex;align-items:center;gap:14px;background:rgba(255,255,255,0.025);border:1.5px solid rgba(46,158,245,0.18);border-radius:12px;padding:16px 20px;cursor:pointer;font-size:15px;font-weight:600;color:#fff;transition:all 0.2s ease;">
-              <span style="font-size:20px;flex-shrink:0;">🦷</span>عيادة أسنان متخصصة
-              <div style="margin-right:auto;width:20px;height:20px;border-radius:5px;background:transparent;border:1.5px solid rgba(46,158,245,0.18);display:flex;align-items:center;justify-content:center;font-size:11px;color:#fff;" data-check></div>
-            </div>
-          
-            <div data-choice="clinicType" data-value="💉 مركز تجميل وبوتوكس" data-multi style="display:flex;align-items:center;gap:14px;background:rgba(255,255,255,0.025);border:1.5px solid rgba(46,158,245,0.18);border-radius:12px;padding:16px 20px;cursor:pointer;font-size:15px;font-weight:600;color:#fff;transition:all 0.2s ease;">
-              <span style="font-size:20px;flex-shrink:0;">💉</span>مركز تجميل وبوتوكس
-              <div style="margin-right:auto;width:20px;height:20px;border-radius:5px;background:transparent;border:1.5px solid rgba(46,158,245,0.18);display:flex;align-items:center;justify-content:center;font-size:11px;color:#fff;" data-check></div>
-            </div>
-          
-            <div data-choice="clinicType" data-value="🌸 مركز عناية بالبشرة والليزر" data-multi style="display:flex;align-items:center;gap:14px;background:rgba(255,255,255,0.025);border:1.5px solid rgba(46,158,245,0.18);border-radius:12px;padding:16px 20px;cursor:pointer;font-size:15px;font-weight:600;color:#fff;transition:all 0.2s ease;">
-              <span style="font-size:20px;flex-shrink:0;">🌸</span>مركز عناية بالبشرة والليزر
-              <div style="margin-right:auto;width:20px;height:20px;border-radius:5px;background:transparent;border:1.5px solid rgba(46,158,245,0.18);display:flex;align-items:center;justify-content:center;font-size:11px;color:#fff;" data-check></div>
-            </div>
-          
-            <div data-choice="clinicType" data-value="🏥 عيادة متعددة التخصصات" data-multi style="display:flex;align-items:center;gap:14px;background:rgba(255,255,255,0.025);border:1.5px solid rgba(46,158,245,0.18);border-radius:12px;padding:16px 20px;cursor:pointer;font-size:15px;font-weight:600;color:#fff;transition:all 0.2s ease;">
-              <span style="font-size:20px;flex-shrink:0;">🏥</span>عيادة متعددة التخصصات
-              <div style="margin-right:auto;width:20px;height:20px;border-radius:5px;background:transparent;border:1.5px solid rgba(46,158,245,0.18);display:flex;align-items:center;justify-content:center;font-size:11px;color:#fff;" data-check></div>
-            </div>
-          
+      <div class="step-wrap active" data-step="1">
+        <div class="step-header">
+          <div class="step-eyebrow">الخطوة 1 من 6</div>
+          <div class="step-title">ما نوع عيادتك أو مركزك؟</div>
+          <div class="step-sub">يمكنك اختيار أكثر من إجابة</div>
         </div>
-        <button data-next="2" disabled style="width:100%;margin-top:24px;background:linear-gradient(135deg,#1A7ED4,#2E9EF5);color:#fff;font-family:'Cairo',sans-serif;font-size:17px;font-weight:900;padding:18px 24px;border-radius:12px;border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:10px;box-shadow:0 6px 32px rgba(46,158,245,0.3);opacity:0.5;">التالي ←</button>
-      </div>
+        <div class="options-grid">
+          <div class="option-card" data-choice="clinicType" data-value="🦷 عيادة أسنان متخصصة" data-multi>
+            <div class="option-icon">🦷</div>
+            <div class="option-label">عيادة أسنان متخصصة</div>
+            <div class="option-check" data-check></div>
+          </div>
+          <div class="option-card" data-choice="clinicType" data-value="💉 مركز تجميل وبوتوكس" data-multi>
+            <div class="option-icon">💉</div>
+            <div class="option-label">مركز تجميل وبوتوكس</div>
+            <div class="option-check" data-check></div>
+          </div>
+          <div class="option-card" data-choice="clinicType" data-value="🌸 مركز عناية بالبشرة والليزر" data-multi>
+            <div class="option-icon">🌸</div>
+            <div class="option-label">مركز عناية بالبشرة والليزر</div>
+            <div class="option-check" data-check></div>
+          </div>
+          <div class="option-card" data-choice="clinicType" data-value="🏥 عيادة متعددة التخصصات" data-multi>
+            <div class="option-icon">🏥</div>
+            <div class="option-label">عيادة متعددة التخصصات</div>
+            <div class="option-check" data-check></div>
+          </div>
+        </div>
+        <div class="btn-row">
+          <button class="btn-next" data-next="2" disabled>التالي ←</button>
+        </div>
       </div>
 
       <!-- STEP 2 -->
-      <div data-step="2" style="display:none;">
-      <div style="animation:stepIn 0.35s cubic-bezier(.4,0,.2,1) both;">
-        <div style="font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:#2E9EF5;margin-bottom:16px;">الخطوة 2 من 6</div>
-        <h3 style="font-size:clamp(22px,3vw,30px);font-weight:900;line-height:1.25;margin:0 0 8px;">ما الخدمة التي تريد زيادة حجوزاتها أكثر؟</h3>
-        <p style="font-size:14px;color:#7A9AB5;margin:0 0 28px;line-height:1.7;">يمكنك اختيار أكثر من إجابة</p>
-        <div style="display:flex;flex-direction:column;gap:10px;">
-          
-            <div data-choice="mainService" data-value="🔩 زراعة الأسنان" data-multi style="display:flex;align-items:center;gap:14px;background:rgba(255,255,255,0.025);border:1.5px solid rgba(46,158,245,0.18);border-radius:12px;padding:16px 20px;cursor:pointer;font-size:15px;font-weight:600;color:#fff;transition:all 0.2s ease;">
-              <span style="font-size:20px;flex-shrink:0;">🔩</span>زراعة الأسنان
-              <div style="margin-right:auto;width:20px;height:20px;border-radius:5px;background:transparent;border:1.5px solid rgba(46,158,245,0.18);display:flex;align-items:center;justify-content:center;font-size:11px;color:#fff;" data-check></div>
-            </div>
-          
-            <div data-choice="mainService" data-value="✨ القشور والابتسامة الهوليوودية" data-multi style="display:flex;align-items:center;gap:14px;background:rgba(255,255,255,0.025);border:1.5px solid rgba(46,158,245,0.18);border-radius:12px;padding:16px 20px;cursor:pointer;font-size:15px;font-weight:600;color:#fff;transition:all 0.2s ease;">
-              <span style="font-size:20px;flex-shrink:0;">✨</span>القشور والابتسامة الهوليوودية
-              <div style="margin-right:auto;width:20px;height:20px;border-radius:5px;background:transparent;border:1.5px solid rgba(46,158,245,0.18);display:flex;align-items:center;justify-content:center;font-size:11px;color:#fff;" data-check></div>
-            </div>
-          
-            <div data-choice="mainService" data-value="💉 البوتوكس والفيلر" data-multi style="display:flex;align-items:center;gap:14px;background:rgba(255,255,255,0.025);border:1.5px solid rgba(46,158,245,0.18);border-radius:12px;padding:16px 20px;cursor:pointer;font-size:15px;font-weight:600;color:#fff;transition:all 0.2s ease;">
-              <span style="font-size:20px;flex-shrink:0;">💉</span>البوتوكس والفيلر
-              <div style="margin-right:auto;width:20px;height:20px;border-radius:5px;background:transparent;border:1.5px solid rgba(46,158,245,0.18);display:flex;align-items:center;justify-content:center;font-size:11px;color:#fff;" data-check></div>
-            </div>
-          
-            <div data-choice="mainService" data-value="🎨 التبييض والتقويم" data-multi style="display:flex;align-items:center;gap:14px;background:rgba(255,255,255,0.025);border:1.5px solid rgba(46,158,245,0.18);border-radius:12px;padding:16px 20px;cursor:pointer;font-size:15px;font-weight:600;color:#fff;transition:all 0.2s ease;">
-              <span style="font-size:20px;flex-shrink:0;">🎨</span>التبييض والتقويم
-              <div style="margin-right:auto;width:20px;height:20px;border-radius:5px;background:transparent;border:1.5px solid rgba(46,158,245,0.18);display:flex;align-items:center;justify-content:center;font-size:11px;color:#fff;" data-check></div>
-            </div>
-          
-            <div data-choice="mainService" data-value="🌿 جلسات البشرة والتقشير" data-multi style="display:flex;align-items:center;gap:14px;background:rgba(255,255,255,0.025);border:1.5px solid rgba(46,158,245,0.18);border-radius:12px;padding:16px 20px;cursor:pointer;font-size:15px;font-weight:600;color:#fff;transition:all 0.2s ease;">
-              <span style="font-size:20px;flex-shrink:0;">🌿</span>جلسات البشرة والتقشير
-              <div style="margin-right:auto;width:20px;height:20px;border-radius:5px;background:transparent;border:1.5px solid rgba(46,158,245,0.18);display:flex;align-items:center;justify-content:center;font-size:11px;color:#fff;" data-check></div>
-            </div>
-          
+      <div class="step-wrap" data-step="2">
+        <div class="step-header">
+          <div class="step-eyebrow">الخطوة 2 من 6</div>
+          <div class="step-title">ما الخدمة التي تريد زيادة حجوزاتها أكثر؟</div>
+          <div class="step-sub">يمكنك اختيار أكثر من إجابة</div>
         </div>
-        <button data-next="3" disabled style="width:100%;margin-top:24px;background:linear-gradient(135deg,#1A7ED4,#2E9EF5);color:#fff;font-family:'Cairo',sans-serif;font-size:17px;font-weight:900;padding:18px 24px;border-radius:12px;border:none;cursor:pointer;box-shadow:0 6px 32px rgba(46,158,245,0.3);opacity:0.5;">التالي ←</button>
-        <button data-back="1" style="width:100%;margin-top:10px;background:none;border:1px solid rgba(46,158,245,0.18);color:#7A9AB5;font-family:'Cairo',sans-serif;font-size:14px;font-weight:700;padding:12px;border-radius:10px;cursor:pointer;">← رجوع</button>
-      </div>
+        <div class="options-grid">
+          <div class="option-card" data-choice="mainService" data-value="🔩 زراعة الأسنان" data-multi>
+            <div class="option-icon">🔩</div><div class="option-label">زراعة الأسنان</div><div class="option-check" data-check></div>
+          </div>
+          <div class="option-card" data-choice="mainService" data-value="✨ القشور والابتسامة الهوليوودية" data-multi>
+            <div class="option-icon">✨</div><div class="option-label">القشور والابتسامة الهوليوودية</div><div class="option-check" data-check></div>
+          </div>
+          <div class="option-card" data-choice="mainService" data-value="💉 البوتوكس والفيلر" data-multi>
+            <div class="option-icon">💉</div><div class="option-label">البوتوكس والفيلر</div><div class="option-check" data-check></div>
+          </div>
+          <div class="option-card" data-choice="mainService" data-value="🎨 التبييض والتقويم" data-multi>
+            <div class="option-icon">🎨</div><div class="option-label">التبييض والتقويم</div><div class="option-check" data-check></div>
+          </div>
+          <div class="option-card" data-choice="mainService" data-value="🌿 جلسات البشرة والتقشير" data-multi>
+            <div class="option-icon">🌿</div><div class="option-label">جلسات البشرة والتقشير</div><div class="option-check" data-check></div>
+          </div>
+        </div>
+        <div class="btn-row">
+          <button class="btn-next" data-next="3" disabled>التالي ←</button>
+          <button class="btn-back" data-back="1">← رجوع</button>
+        </div>
       </div>
 
       <!-- STEP 3 -->
-      <div data-step="3" style="display:none;">
-      <div style="animation:stepIn 0.35s cubic-bezier(.4,0,.2,1) both;">
-        <div style="font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:#2E9EF5;margin-bottom:16px;">الخطوة 3 من 6</div>
-        <h3 style="font-size:clamp(22px,3vw,30px);font-weight:900;line-height:1.25;margin:0 0 8px;">كم موعداً تحجز لهذه الخدمة حالياً في الشهر؟</h3>
-        <p style="font-size:14px;color:#7A9AB5;margin:0 0 28px;line-height:1.7;">كن صريحاً — هذا يساعدنا نقيس حجم الفرصة الحقيقية لعيادتك</p>
-        <div style="display:flex;flex-direction:column;gap:10px;">
-          
-            <div data-choice="currentBookings" data-value="😔 أقل من 10 مواعيد" style="display:flex;align-items:center;gap:14px;background:rgba(255,255,255,0.025);border:1.5px solid rgba(46,158,245,0.18);border-radius:12px;padding:16px 20px;cursor:pointer;font-size:15px;font-weight:600;color:#fff;transition:all 0.2s ease;">
-              <span style="font-size:20px;flex-shrink:0;">😔</span>أقل من 10 مواعيد
-              <div style="margin-right:auto;width:20px;height:20px;border-radius:50%;background:transparent;border:1.5px solid rgba(46,158,245,0.18);display:flex;align-items:center;justify-content:center;font-size:11px;color:#fff;" data-check></div>
-            </div>
-          
-            <div data-choice="currentBookings" data-value="🙂 10 إلى 30 موعداً" style="display:flex;align-items:center;gap:14px;background:rgba(255,255,255,0.025);border:1.5px solid rgba(46,158,245,0.18);border-radius:12px;padding:16px 20px;cursor:pointer;font-size:15px;font-weight:600;color:#fff;transition:all 0.2s ease;">
-              <span style="font-size:20px;flex-shrink:0;">🙂</span>10 إلى 30 موعداً
-              <div style="margin-right:auto;width:20px;height:20px;border-radius:50%;background:transparent;border:1.5px solid rgba(46,158,245,0.18);display:flex;align-items:center;justify-content:center;font-size:11px;color:#fff;" data-check></div>
-            </div>
-          
-            <div data-choice="currentBookings" data-value="😊 30 إلى 60 موعداً" style="display:flex;align-items:center;gap:14px;background:rgba(255,255,255,0.025);border:1.5px solid rgba(46,158,245,0.18);border-radius:12px;padding:16px 20px;cursor:pointer;font-size:15px;font-weight:600;color:#fff;transition:all 0.2s ease;">
-              <span style="font-size:20px;flex-shrink:0;">😊</span>30 إلى 60 موعداً
-              <div style="margin-right:auto;width:20px;height:20px;border-radius:50%;background:transparent;border:1.5px solid rgba(46,158,245,0.18);display:flex;align-items:center;justify-content:center;font-size:11px;color:#fff;" data-check></div>
-            </div>
-          
-            <div data-choice="currentBookings" data-value="🚀 أكثر من 60 موعداً" style="display:flex;align-items:center;gap:14px;background:rgba(255,255,255,0.025);border:1.5px solid rgba(46,158,245,0.18);border-radius:12px;padding:16px 20px;cursor:pointer;font-size:15px;font-weight:600;color:#fff;transition:all 0.2s ease;">
-              <span style="font-size:20px;flex-shrink:0;">🚀</span>أكثر من 60 موعداً
-              <div style="margin-right:auto;width:20px;height:20px;border-radius:50%;background:transparent;border:1.5px solid rgba(46,158,245,0.18);display:flex;align-items:center;justify-content:center;font-size:11px;color:#fff;" data-check></div>
-            </div>
-          
+      <div class="step-wrap" data-step="3">
+        <div class="step-header">
+          <div class="step-eyebrow">الخطوة 3 من 6</div>
+          <div class="step-title">كم موعداً تحجز لهذه الخدمة حالياً في الشهر؟</div>
+          <div class="step-sub">كن صريحاً — هذا يساعدنا نقيس حجم الفرصة الحقيقية لعيادتك</div>
         </div>
-        <button data-next="4" disabled style="width:100%;margin-top:24px;background:linear-gradient(135deg,#1A7ED4,#2E9EF5);color:#fff;font-family:'Cairo',sans-serif;font-size:17px;font-weight:900;padding:18px 24px;border-radius:12px;border:none;cursor:pointer;box-shadow:0 6px 32px rgba(46,158,245,0.3);opacity:0.5;">التالي ←</button>
-        <button data-back="2" style="width:100%;margin-top:10px;background:none;border:1px solid rgba(46,158,245,0.18);color:#7A9AB5;font-family:'Cairo',sans-serif;font-size:14px;font-weight:700;padding:12px;border-radius:10px;cursor:pointer;">← رجوع</button>
-      </div>
+        <div class="options-grid">
+          <div class="option-card" data-choice="currentBookings" data-value="😔 أقل من 10 مواعيد">
+            <div class="option-icon">😔</div><div class="option-label">أقل من 10 مواعيد</div><div class="option-check" data-check></div>
+          </div>
+          <div class="option-card" data-choice="currentBookings" data-value="🙂 10 إلى 30 موعداً">
+            <div class="option-icon">🙂</div><div class="option-label">10 إلى 30 موعداً</div><div class="option-check" data-check></div>
+          </div>
+          <div class="option-card" data-choice="currentBookings" data-value="😊 30 إلى 60 موعداً">
+            <div class="option-icon">😊</div><div class="option-label">30 إلى 60 موعداً</div><div class="option-check" data-check></div>
+          </div>
+          <div class="option-card" data-choice="currentBookings" data-value="🚀 أكثر من 60 موعداً">
+            <div class="option-icon">🚀</div><div class="option-label">أكثر من 60 موعداً</div><div class="option-check" data-check></div>
+          </div>
+        </div>
+        <div class="btn-row">
+          <button class="btn-next" data-next="4" disabled>التالي ←</button>
+          <button class="btn-back" data-back="2">← رجوع</button>
+        </div>
       </div>
 
       <!-- STEP 4 -->
-      <div data-step="4" style="display:none;">
-      <div style="animation:stepIn 0.35s cubic-bezier(.4,0,.2,1) both;">
-        <div style="font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:#2E9EF5;margin-bottom:16px;">الخطوة 4 من 6</div>
-        <h3 style="font-size:clamp(22px,3vw,30px);font-weight:900;line-height:1.25;margin:0 0 8px;">ما أكبر تحدٍّ تواجهه حالياً في جذب مرضى جدد؟</h3>
-        <p style="font-size:14px;color:#7A9AB5;margin:0 0 28px;line-height:1.7;">يمكنك اختيار أكثر من إجابة</p>
-        <div style="display:flex;flex-direction:column;gap:10px;">
-          
-            <div data-choice="bigChallenge" data-value="📵 ما أحد يرد على الليدز بسرعة" data-multi style="display:flex;align-items:center;gap:14px;background:rgba(255,255,255,0.025);border:1.5px solid rgba(46,158,245,0.18);border-radius:12px;padding:16px 20px;cursor:pointer;font-size:15px;font-weight:600;color:#fff;transition:all 0.2s ease;">
-              <span style="font-size:20px;flex-shrink:0;">📵</span>ما أحد يرد على الليدز بسرعة
-              <div style="margin-right:auto;width:20px;height:20px;border-radius:5px;background:transparent;border:1.5px solid rgba(46,158,245,0.18);display:flex;align-items:center;justify-content:center;font-size:11px;color:#fff;" data-check></div>
-            </div>
-          
-            <div data-choice="bigChallenge" data-value="💸 أصرف على الإعلانات بدون نتيجة" data-multi style="display:flex;align-items:center;gap:14px;background:rgba(255,255,255,0.025);border:1.5px solid rgba(46,158,245,0.18);border-radius:12px;padding:16px 20px;cursor:pointer;font-size:15px;font-weight:600;color:#fff;transition:all 0.2s ease;">
-              <span style="font-size:20px;flex-shrink:0;">💸</span>أصرف على الإعلانات بدون نتيجة
-              <div style="margin-right:auto;width:20px;height:20px;border-radius:5px;background:transparent;border:1.5px solid rgba(46,158,245,0.18);display:flex;align-items:center;justify-content:center;font-size:11px;color:#fff;" data-check></div>
-            </div>
-          
-            <div data-choice="bigChallenge" data-value="🪑 مرضى يحجزون ولا يحضرون" data-multi style="display:flex;align-items:center;gap:14px;background:rgba(255,255,255,0.025);border:1.5px solid rgba(46,158,245,0.18);border-radius:12px;padding:16px 20px;cursor:pointer;font-size:15px;font-weight:600;color:#fff;transition:all 0.2s ease;">
-              <span style="font-size:20px;flex-shrink:0;">🪑</span>مرضى يحجزون ولا يحضرون
-              <div style="margin-right:auto;width:20px;height:20px;border-radius:5px;background:transparent;border:1.5px solid rgba(46,158,245,0.18);display:flex;align-items:center;justify-content:center;font-size:11px;color:#fff;" data-check></div>
-            </div>
-          
-            <div data-choice="bigChallenge" data-value="📊 لا يوجد نظام واضح — كل شيء عشوائي" data-multi style="display:flex;align-items:center;gap:14px;background:rgba(255,255,255,0.025);border:1.5px solid rgba(46,158,245,0.18);border-radius:12px;padding:16px 20px;cursor:pointer;font-size:15px;font-weight:600;color:#fff;transition:all 0.2s ease;">
-              <span style="font-size:20px;flex-shrink:0;">📊</span>لا يوجد نظام واضح — كل شيء عشوائي
-              <div style="margin-right:auto;width:20px;height:20px;border-radius:5px;background:transparent;border:1.5px solid rgba(46,158,245,0.18);display:flex;align-items:center;justify-content:center;font-size:11px;color:#fff;" data-check></div>
-            </div>
-          
+      <div class="step-wrap" data-step="4">
+        <div class="step-header">
+          <div class="step-eyebrow">الخطوة 4 من 6</div>
+          <div class="step-title">ما أكبر تحدٍّ تواجهه حالياً في جذب مرضى جدد؟</div>
+          <div class="step-sub">يمكنك اختيار أكثر من إجابة</div>
         </div>
-        <button data-next="5" disabled style="width:100%;margin-top:24px;background:linear-gradient(135deg,#1A7ED4,#2E9EF5);color:#fff;font-family:'Cairo',sans-serif;font-size:17px;font-weight:900;padding:18px 24px;border-radius:12px;border:none;cursor:pointer;box-shadow:0 6px 32px rgba(46,158,245,0.3);opacity:0.5;">التالي ←</button>
-        <button data-back="3" style="width:100%;margin-top:10px;background:none;border:1px solid rgba(46,158,245,0.18);color:#7A9AB5;font-family:'Cairo',sans-serif;font-size:14px;font-weight:700;padding:12px;border-radius:10px;cursor:pointer;">← رجوع</button>
-      </div>
+        <div class="options-grid">
+          <div class="option-card" data-choice="bigChallenge" data-value="📵 ما أحد يرد على الليدز بسرعة" data-multi>
+            <div class="option-icon">📵</div><div class="option-label">ما أحد يرد على الليدز بسرعة</div><div class="option-check" data-check></div>
+          </div>
+          <div class="option-card" data-choice="bigChallenge" data-value="💸 أصرف على الإعلانات بدون نتيجة" data-multi>
+            <div class="option-icon">💸</div><div class="option-label">أصرف على الإعلانات بدون نتيجة</div><div class="option-check" data-check></div>
+          </div>
+          <div class="option-card" data-choice="bigChallenge" data-value="🪑 مرضى يحجزون ولا يحضرون" data-multi>
+            <div class="option-icon">🪑</div><div class="option-label">مرضى يحجزون ولا يحضرون</div><div class="option-check" data-check></div>
+          </div>
+          <div class="option-card" data-choice="bigChallenge" data-value="📊 لا يوجد نظام واضح — كل شيء عشوائي" data-multi>
+            <div class="option-icon">📊</div><div class="option-label">لا يوجد نظام واضح — كل شيء عشوائي</div><div class="option-check" data-check></div>
+          </div>
+        </div>
+        <div class="btn-row">
+          <button class="btn-next" data-next="5" disabled>التالي ←</button>
+          <button class="btn-back" data-back="3">← رجوع</button>
+        </div>
       </div>
 
       <!-- STEP 5 -->
-      <div data-step="5" style="display:none;">
-      <div style="animation:stepIn 0.35s cubic-bezier(.4,0,.2,1) both;">
-        <div style="font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:#2E9EF5;margin-bottom:16px;">الخطوة 5 من 6</div>
-        <h3 style="font-size:clamp(22px,3vw,30px);font-weight:900;line-height:1.25;margin:0 0 8px;">كم ميزانيتك الشهرية للإعلانات الآن؟</h3>
-        <p style="font-size:14px;color:#7A9AB5;margin:0 0 28px;line-height:1.7;">هذا يساعدنا نحدد هل نقدر نحقق لك العائد المناسب (ريال أو درهم)</p>
-        <div style="display:flex;flex-direction:column;gap:10px;">
-          
-            <div data-choice="adBudget" data-value="🌱 لا أصرف على الإعلانات حالياً" style="display:flex;align-items:center;gap:14px;background:rgba(255,255,255,0.025);border:1.5px solid rgba(46,158,245,0.18);border-radius:12px;padding:16px 20px;cursor:pointer;font-size:15px;font-weight:600;color:#fff;transition:all 0.2s ease;">
-              <span style="font-size:20px;flex-shrink:0;">🌱</span>لا أصرف على الإعلانات حالياً
-              <div style="margin-right:auto;width:20px;height:20px;border-radius:50%;background:transparent;border:1.5px solid rgba(46,158,245,0.18);display:flex;align-items:center;justify-content:center;font-size:11px;color:#fff;" data-check></div>
-            </div>
-          
-            <div data-choice="adBudget" data-value="📈 أقل من 3,000 شهرياً" style="display:flex;align-items:center;gap:14px;background:rgba(255,255,255,0.025);border:1.5px solid rgba(46,158,245,0.18);border-radius:12px;padding:16px 20px;cursor:pointer;font-size:15px;font-weight:600;color:#fff;transition:all 0.2s ease;">
-              <span style="font-size:20px;flex-shrink:0;">📈</span>أقل من 3,000 شهرياً
-              <div style="margin-right:auto;width:20px;height:20px;border-radius:50%;background:transparent;border:1.5px solid rgba(46,158,245,0.18);display:flex;align-items:center;justify-content:center;font-size:11px;color:#fff;" data-check></div>
-            </div>
-          
-            <div data-choice="adBudget" data-value="💰 3,000 إلى 10,000" style="display:flex;align-items:center;gap:14px;background:rgba(255,255,255,0.025);border:1.5px solid rgba(46,158,245,0.18);border-radius:12px;padding:16px 20px;cursor:pointer;font-size:15px;font-weight:600;color:#fff;transition:all 0.2s ease;">
-              <span style="font-size:20px;flex-shrink:0;">💰</span>3,000 إلى 10,000
-              <div style="margin-right:auto;width:20px;height:20px;border-radius:50%;background:transparent;border:1.5px solid rgba(46,158,245,0.18);display:flex;align-items:center;justify-content:center;font-size:11px;color:#fff;" data-check></div>
-            </div>
-          
-            <div data-choice="adBudget" data-value="🏆 أكثر من 10,000 شهرياً" style="display:flex;align-items:center;gap:14px;background:rgba(255,255,255,0.025);border:1.5px solid rgba(46,158,245,0.18);border-radius:12px;padding:16px 20px;cursor:pointer;font-size:15px;font-weight:600;color:#fff;transition:all 0.2s ease;">
-              <span style="font-size:20px;flex-shrink:0;">🏆</span>أكثر من 10,000 شهرياً
-              <div style="margin-right:auto;width:20px;height:20px;border-radius:50%;background:transparent;border:1.5px solid rgba(46,158,245,0.18);display:flex;align-items:center;justify-content:center;font-size:11px;color:#fff;" data-check></div>
-            </div>
-          
+      <div class="step-wrap" data-step="5">
+        <div class="step-header">
+          <div class="step-eyebrow">الخطوة 5 من 6</div>
+          <div class="step-title">كم ميزانيتك الشهرية للإعلانات الآن؟</div>
+          <div class="step-sub">هذا يساعدنا نحدد هل نقدر نحقق لك العائد المناسب (ريال أو درهم)</div>
         </div>
-        <button data-next="6" disabled style="width:100%;margin-top:24px;background:linear-gradient(135deg,#1A7ED4,#2E9EF5);color:#fff;font-family:'Cairo',sans-serif;font-size:17px;font-weight:900;padding:18px 24px;border-radius:12px;border:none;cursor:pointer;box-shadow:0 6px 32px rgba(46,158,245,0.3);opacity:0.5;">التالي ←</button>
-        <button data-back="4" style="width:100%;margin-top:10px;background:none;border:1px solid rgba(46,158,245,0.18);color:#7A9AB5;font-family:'Cairo',sans-serif;font-size:14px;font-weight:700;padding:12px;border-radius:10px;cursor:pointer;">← رجوع</button>
-      </div>
+        <div class="options-grid">
+          <div class="option-card" data-choice="adBudget" data-value="🌱 لا أصرف على الإعلانات حالياً">
+            <div class="option-icon">🌱</div><div class="option-label">لا أصرف على الإعلانات حالياً</div><div class="option-check" data-check></div>
+          </div>
+          <div class="option-card" data-choice="adBudget" data-value="📈 أقل من 3,000 شهرياً">
+            <div class="option-icon">📈</div><div class="option-label">أقل من 3,000 شهرياً</div><div class="option-check" data-check></div>
+          </div>
+          <div class="option-card" data-choice="adBudget" data-value="💰 3,000 إلى 10,000">
+            <div class="option-icon">💰</div><div class="option-label">3,000 إلى 10,000</div><div class="option-check" data-check></div>
+          </div>
+          <div class="option-card" data-choice="adBudget" data-value="🏆 أكثر من 10,000 شهرياً">
+            <div class="option-icon">🏆</div><div class="option-label">أكثر من 10,000 شهرياً</div><div class="option-check" data-check></div>
+          </div>
+        </div>
+        <div class="btn-row">
+          <button class="btn-next" data-next="6" disabled>التالي ←</button>
+          <button class="btn-back" data-back="4">← رجوع</button>
+        </div>
       </div>
 
       <!-- STEP 6 -->
-      <div data-step="6" style="display:none;">
-      <div style="animation:stepIn 0.35s cubic-bezier(.4,0,.2,1) both;">
-        <div style="font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:#2E9EF5;margin-bottom:16px;">الخطوة 6 من 6 — الأهم</div>
-        <h3 style="font-size:clamp(22px,3vw,30px);font-weight:900;line-height:1.25;margin:0 0 8px;">أين نرسل لك تحليل عيادتك؟</h3>
-        <p style="font-size:14px;color:#7A9AB5;margin:0 0 28px;line-height:1.7;">بعد التعبئة، ستفتح لك صفحة لحجز موعد استشارتك مباشرة على تقويمنا</p>
-        <div style="display:flex;flex-direction:column;gap:14px;">
-          <div style="display:grid;grid-template-columns:var(--fieldRowCols);gap:12px;">
-            <div style="display:flex;flex-direction:column;gap:7px;">
-              <label style="font-size:13px;font-weight:700;color:#7A9AB5;">الاسم الكريم</label>
-              <input type="text" data-field="nameField" placeholder="د. محمد العمري" style="background:rgba(255,255,255,0.04);border:1.5px solid rgba(46,158,245,0.18);border-radius:10px;padding:14px 16px;font-size:15px;font-weight:600;color:#fff;font-family:'Cairo',sans-serif;width:100%;direction:rtl;">
+      <div class="step-wrap" data-step="6">
+        <div class="step-header">
+          <div class="step-eyebrow">الخطوة 6 من 6 — الأهم</div>
+          <div class="step-title">أين نرسل لك تحليل عيادتك؟</div>
+          <div class="step-sub">بعد التعبئة، ستفتح لك صفحة لحجز موعد استشارتك مباشرة على تقويمنا</div>
+        </div>
+        <div class="field-group">
+          <div class="field-row">
+            <div class="field">
+              <label>الاسم الكريم</label>
+              <input type="text" placeholder="د. محمد العمري" data-field="nameField">
             </div>
-            <div style="display:flex;flex-direction:column;gap:7px;">
-              <label style="font-size:13px;font-weight:700;color:#7A9AB5;">اسم العيادة</label>
-              <input type="text" data-field="clinicField" placeholder="عيادة النور للأسنان" style="background:rgba(255,255,255,0.04);border:1.5px solid rgba(46,158,245,0.18);border-radius:10px;padding:14px 16px;font-size:15px;font-weight:600;color:#fff;font-family:'Cairo',sans-serif;width:100%;direction:rtl;">
-            </div>
-          </div>
-          <div style="display:flex;flex-direction:column;gap:7px;">
-            <label style="font-size:13px;font-weight:700;color:#7A9AB5;">رقم الجوال</label>
-            <input type="tel" data-field="phoneField" placeholder="05XXXXXXXX" style="background:rgba(255,255,255,0.04);border:1.5px solid rgba(46,158,245,0.18);border-radius:10px;padding:14px 16px;font-size:15px;font-weight:600;color:#fff;font-family:'Cairo',sans-serif;width:100%;direction:rtl;">
-          </div>
-          <div style="display:flex;flex-direction:column;gap:10px;">
-            <label style="font-size:13px;font-weight:700;color:#7A9AB5;">الدولة والمدينة</label>
-            <div style="font-size:12px;font-weight:700;color:#7DC8FA;">🇸🇦 السعودية</div>
-            <div style="display:flex;flex-wrap:wrap;gap:8px;">
-              
-                <div data-choice="cityField" data-value="الرياض" style="background:rgba(255,255,255,0.025);border:1.5px solid rgba(46,158,245,0.18);border-radius:9px;padding:9px 16px;cursor:pointer;font-size:13.5px;font-weight:600;color:#fff;">الرياض</div>
-              
-                <div data-choice="cityField" data-value="جدة" style="background:rgba(255,255,255,0.025);border:1.5px solid rgba(46,158,245,0.18);border-radius:9px;padding:9px 16px;cursor:pointer;font-size:13.5px;font-weight:600;color:#fff;">جدة</div>
-              
-                <div data-choice="cityField" data-value="الدمام" style="background:rgba(255,255,255,0.025);border:1.5px solid rgba(46,158,245,0.18);border-radius:9px;padding:9px 16px;cursor:pointer;font-size:13.5px;font-weight:600;color:#fff;">الدمام</div>
-              
-                <div data-choice="cityField" data-value="مكة المكرمة" style="background:rgba(255,255,255,0.025);border:1.5px solid rgba(46,158,245,0.18);border-radius:9px;padding:9px 16px;cursor:pointer;font-size:13.5px;font-weight:600;color:#fff;">مكة المكرمة</div>
-              
-                <div data-choice="cityField" data-value="المدينة المنورة" style="background:rgba(255,255,255,0.025);border:1.5px solid rgba(46,158,245,0.18);border-radius:9px;padding:9px 16px;cursor:pointer;font-size:13.5px;font-weight:600;color:#fff;">المدينة المنورة</div>
-              
-                <div data-choice="cityField" data-value="الخبر" style="background:rgba(255,255,255,0.025);border:1.5px solid rgba(46,158,245,0.18);border-radius:9px;padding:9px 16px;cursor:pointer;font-size:13.5px;font-weight:600;color:#fff;">الخبر</div>
-              
-                <div data-choice="cityField" data-value="أخرى — السعودية" style="background:rgba(255,255,255,0.025);border:1.5px solid rgba(46,158,245,0.18);border-radius:9px;padding:9px 16px;cursor:pointer;font-size:13.5px;font-weight:600;color:#fff;">أخرى — السعودية</div>
-              
-            </div>
-            <div style="font-size:12px;font-weight:700;color:#7DC8FA;margin-top:4px;">🇦🇪 الإمارات</div>
-            <div style="display:flex;flex-wrap:wrap;gap:8px;">
-              
-                <div data-choice="cityField" data-value="دبي" style="background:rgba(255,255,255,0.025);border:1.5px solid rgba(46,158,245,0.18);border-radius:9px;padding:9px 16px;cursor:pointer;font-size:13.5px;font-weight:600;color:#fff;">دبي</div>
-              
-                <div data-choice="cityField" data-value="أبوظبي" style="background:rgba(255,255,255,0.025);border:1.5px solid rgba(46,158,245,0.18);border-radius:9px;padding:9px 16px;cursor:pointer;font-size:13.5px;font-weight:600;color:#fff;">أبوظبي</div>
-              
-                <div data-choice="cityField" data-value="الشارقة" style="background:rgba(255,255,255,0.025);border:1.5px solid rgba(46,158,245,0.18);border-radius:9px;padding:9px 16px;cursor:pointer;font-size:13.5px;font-weight:600;color:#fff;">الشارقة</div>
-              
-                <div data-choice="cityField" data-value="عجمان" style="background:rgba(255,255,255,0.025);border:1.5px solid rgba(46,158,245,0.18);border-radius:9px;padding:9px 16px;cursor:pointer;font-size:13.5px;font-weight:600;color:#fff;">عجمان</div>
-              
-                <div data-choice="cityField" data-value="أخرى — الإمارات" style="background:rgba(255,255,255,0.025);border:1.5px solid rgba(46,158,245,0.18);border-radius:9px;padding:9px 16px;cursor:pointer;font-size:13.5px;font-weight:600;color:#fff;">أخرى — الإمارات</div>
-              
+            <div class="field">
+              <label>اسم العيادة</label>
+              <input type="text" placeholder="عيادة النور" data-field="clinicField">
             </div>
           </div>
-          <div style="display:flex;flex-direction:column;gap:7px;">
-            <label style="font-size:13px;font-weight:700;color:#7A9AB5;">أي شيء تريد إضافته؟ <span style="color:#7A9AB5;font-weight:500;">(اختياري)</span></label>
-            <textarea data-field="extraField" placeholder="مثال: لدي عيادة ثانية، أو أريد التركيز على زراعة الأسنان فقط..." style="resize:none;min-height:80px;background:rgba(255,255,255,0.04);border:1.5px solid rgba(46,158,245,0.18);border-radius:10px;padding:14px 16px;font-size:15px;font-weight:600;color:#fff;font-family:'Cairo',sans-serif;width:100%;direction:rtl;"></textarea>
+          <div class="field">
+            <label>رقم الجوال</label>
+            <input type="tel" placeholder="05xxxxxxxx" data-field="phoneField">
+          </div>
+          <div class="field">
+            <label>الدولة والمدينة</label>
+            <div class="city-section">
+              <div class="city-country">🇸🇦 السعودية</div>
+              <div class="city-chips">
+                <div class="city-chip" data-choice="cityField" data-value="الرياض">الرياض</div>
+                <div class="city-chip" data-choice="cityField" data-value="جدة">جدة</div>
+                <div class="city-chip" data-choice="cityField" data-value="الدمام">الدمام</div>
+                <div class="city-chip" data-choice="cityField" data-value="مكة المكرمة">مكة المكرمة</div>
+                <div class="city-chip" data-choice="cityField" data-value="المدينة المنورة">المدينة المنورة</div>
+                <div class="city-chip" data-choice="cityField" data-value="الخبر">الخبر</div>
+                <div class="city-chip" data-choice="cityField" data-value="أخرى — السعودية">أخرى</div>
+              </div>
+            </div>
+            <div class="city-section">
+              <div class="city-country">🇦🇪 الإمارات</div>
+              <div class="city-chips">
+                <div class="city-chip" data-choice="cityField" data-value="دبي">دبي</div>
+                <div class="city-chip" data-choice="cityField" data-value="أبوظبي">أبوظبي</div>
+                <div class="city-chip" data-choice="cityField" data-value="الشارقة">الشارقة</div>
+                <div class="city-chip" data-choice="cityField" data-value="عجمان">عجمان</div>
+                <div class="city-chip" data-choice="cityField" data-value="أخرى — الإمارات">أخرى</div>
+              </div>
+            </div>
+          </div>
+          <div class="field">
+            <label>أي شيء تريد إضافته؟ (اختياري)</label>
+            <textarea placeholder="أي تفاصيل إضافية..." data-field="extraField"></textarea>
           </div>
         </div>
-        <button data-submit disabled style="width:100%;margin-top:24px;background:linear-gradient(135deg,#1A7ED4,#2E9EF5,#5BB8F8,#1A7ED4);background-size:250% auto;color:#fff;font-family:'Cairo',sans-serif;font-size:17px;font-weight:900;padding:18px 24px;border-radius:12px;border:none;cursor:pointer;box-shadow:0 6px 32px rgba(46,158,245,0.3);opacity:0.5;animation:none;">🚀 احجز استشارتي المجانية الآن</button>
-        <button data-back="5" style="width:100%;margin-top:10px;background:none;border:1px solid rgba(46,158,245,0.18);color:#7A9AB5;font-family:'Cairo',sans-serif;font-size:14px;font-weight:700;padding:12px;border-radius:10px;cursor:pointer;">← رجوع</button>
-        <p style="font-size:11px;color:#7A9AB5;margin-top:14px;text-align:center;line-height:1.6;">🔒 معلوماتك محمية ولن تُشارك مع أي طرف. بالضغط على الزر أعلاه أنت توافق على أن نتواصل معك.</p>
-      </div>
+        <div class="btn-row">
+          <button class="btn-submit" data-submit disabled>🚀 احجز استشارتي المجانية الآن</button>
+          <button class="btn-back" data-back="5">← رجوع</button>
+          <div class="privacy-note">🔒 معلوماتك محمية ولن تُشارك مع أي طرف.<br>بالضغط على الزر أعلاه أنت توافق على أن نتواصل معك.</div>
+        </div>
       </div>
 
+    </div><!-- /form view -->
+
+    <!-- CONFIRMATION VIEW -->
+    <div class="confirm-wrap" data-view="confirm">
+      <div class="confirm-check">✓</div>
+      <div>
+        <div class="confirm-title">وصل طلبك! <span>خطوة أخيرة</span></div>
+      </div>
+      <p class="confirm-sub">اضغط الزر أدناه لتختار الوقت المناسب لك مباشرة على تقويمنا — استشارتك المجانية تُحجز في دقيقة واحدة.</p>
+      <div class="confirm-steps">
+        <div class="confirm-step">
+          <div class="confirm-step-num">١</div>
+          <div><div class="confirm-step-title">اختر وقتك على التقويم</div><div class="confirm-step-text">افتح تقويمنا واختر الموعد الذي يناسبك خلال الأيام القادمة</div></div>
+        </div>
+        <div class="confirm-step">
+          <div class="confirm-step-num">٢</div>
+          <div><div class="confirm-step-title">مكالمة تشخيصية</div><div class="confirm-step-text">نراجع إجاباتك مسبقاً، فتكون المكالمة مركّزة ومباشرة على فرصتك الحقيقية</div></div>
+        </div>
+        <div class="confirm-step">
+          <div class="confirm-step-num">٣</div>
+          <div><div class="confirm-step-title">خطة نمو مخصصة</div><div class="confirm-step-text">تحصل على خطة واضحة تحدد كم مريضاً إضافياً تستطيع تحقيقه — مجاناً</div></div>
+        </div>
+      </div>
+      <a class="btn-calendar" href="https://calendar.app.google/bWR9T29haY31qb5a6" target="_blank" rel="noopener">
+        📅 احجز مكالمتك الآن
+      </a>
+      <div class="confirm-hint">سيفتح تقويم Google Calendar لاختيار وقتك بنفسك</div>
     </div>
-  </div>
-  </div>
 
-  <!-- CONFIRMATION -->
-  <div data-view="confirm" style="display:none;">
-  <div style="text-align:center;padding:150px 24px 80px;position:relative;z-index:1;max-width:560px;margin:0 auto;">
-    <div style="width:84px;height:84px;border-radius:50%;background:rgba(29,185,84,0.12);border:2px solid #1DB954;display:flex;align-items:center;justify-content:center;font-size:38px;margin:0 auto 28px;animation:confirmPop 0.6s cubic-bezier(.3,1.5,.4,1) both;">✓</div>
-    <h2 style="font-size:clamp(26px,4vw,38px);font-weight:900;line-height:1.25;margin:0 0 14px;">وصل طلبك! <span style="color:#1DB954;">خطوة أخيرة</span></h2>
-    <p style="font-size:16px;color:#7A9AB5;line-height:1.8;max-width:420px;margin:0 auto 36px;">
-      اضغط الزر أدناه لتختار الوقت المناسب لك مباشرة على تقويمنا —
-      استشارتك المجانية تُحجز في دقيقة واحدة.
-    </p>
+  </div><!-- /form-panel -->
+</div><!-- /page-grid -->
 
-    <div style="display:flex;flex-direction:column;gap:12px;text-align:right;max-width:420px;margin:0 auto 36px;">
-      <div style="display:flex;align-items:flex-start;gap:14px;background:rgba(255,255,255,0.03);border:1px solid rgba(46,158,245,0.18);border-radius:12px;padding:16px 18px;">
-        <div style="width:28px;height:28px;border-radius:50%;background:rgba(46,158,245,0.15);border:1px solid rgba(46,158,245,0.3);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;color:#2E9EF5;flex-shrink:0;">١</div>
-        <p style="font-size:14px;color:#7A9AB5;line-height:1.65;margin:0;"><strong style="color:#fff;display:block;margin-bottom:2px;">اختر وقتك على التقويم</strong>افتح تقويمنا واختر الموعد الذي يناسبك خلال الأيام القادمة</p>
-      </div>
-      <div style="display:flex;align-items:flex-start;gap:14px;background:rgba(255,255,255,0.03);border:1px solid rgba(46,158,245,0.18);border-radius:12px;padding:16px 18px;">
-        <div style="width:28px;height:28px;border-radius:50%;background:rgba(46,158,245,0.15);border:1px solid rgba(46,158,245,0.3);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;color:#2E9EF5;flex-shrink:0;">٢</div>
-        <p style="font-size:14px;color:#7A9AB5;line-height:1.65;margin:0;"><strong style="color:#fff;display:block;margin-bottom:2px;">مكالمة تشخيصية</strong>نراجع إجاباتك مسبقاً، فتكون المكالمة مركّزة ومباشرة على فرصتك الحقيقية</p>
-      </div>
-      <div style="display:flex;align-items:flex-start;gap:14px;background:rgba(255,255,255,0.03);border:1px solid rgba(46,158,245,0.18);border-radius:12px;padding:16px 18px;">
-        <div style="width:28px;height:28px;border-radius:50%;background:rgba(46,158,245,0.15);border:1px solid rgba(46,158,245,0.3);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;color:#2E9EF5;flex-shrink:0;">٣</div>
-        <p style="font-size:14px;color:#7A9AB5;line-height:1.65;margin:0;"><strong style="color:#fff;display:block;margin-bottom:2px;">خطة نمو مخصصة</strong>تحصل على خطة واضحة تحدد كم مريضاً إضافياً تستطيع تحقيقه — مجاناً</p>
-      </div>
-    </div>
-
-    <a href="https://calendar.app.google/bWR9T29haY31qb5a6" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:10px;background:linear-gradient(135deg,#1A7ED4,#2E9EF5,#5BB8F8,#1A7ED4);background-size:250% auto;color:#fff;font-family:'Cairo',sans-serif;font-size:17px;font-weight:900;padding:18px 44px;border-radius:12px;text-decoration:none;animation:shimmerBtn 4s linear infinite, glowPulse 3s ease-in-out infinite;">📅 احجز مكالمتك الآن</a>
-    <p style="margin-top:16px;font-size:13px;color:#7A9AB5;font-weight:700;">سيفتح تقويم Google Calendar لاختيار وقتك بنفسك</p>
-  </div>
-  </div>
-
-</div>
 <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
-<script>
-  (function(){ emailjs.init({ publicKey: 'H8RjXTquDRdA_8BX1' }); })();
-</script>
+<script>(function(){ emailjs.init({ publicKey: 'H8RjXTquDRdA_8BX1' }); })();</script>
 <script>
 (function(){
-  var SEL = { bg:'rgba(46,158,245,0.12)', border:'#2E9EF5', checkBg:'#2E9EF5', mark:'\u2713' };
-  var UNSEL = { bg:'rgba(255,255,255,0.025)', border:'rgba(46,158,245,0.18)', checkBg:'transparent', mark:'' };
-
-  var state = {
-    step: 1,
-    clinicType: [], mainService: [], bigChallenge: [],
-    currentBookings: '', adBudget: '', cityField: '',
-    nameField: '', clinicField: '', phoneField: '', extraField: '',
-    submitted: false
+  var state={
+    step:1,
+    clinicType:[],mainService:[],bigChallenge:[],
+    currentBookings:'',adBudget:'',cityField:'',
+    nameField:'',clinicField:'',phoneField:'',extraField:'',
+    submitted:false
   };
-  var GUARDS = {2:'clinicType', 3:'mainService', 4:'currentBookings', 5:'bigChallenge', 6:'adBudget'};
+  var GUARDS={2:'clinicType',3:'mainService',4:'currentBookings',5:'bigChallenge',6:'adBudget'};
 
   function paintGroup(group){
     document.querySelectorAll('[data-choice="'+group+'"]').forEach(function(el){
-      var v = el.getAttribute('data-value');
-      var selected = Array.isArray(state[group]) ? state[group].indexOf(v) !== -1 : state[group] === v;
-      var s = selected ? SEL : UNSEL;
-      el.style.background = s.bg;
-      el.style.borderColor = s.border;
-      var check = el.querySelector('[data-check]');
-      if (check){ check.style.background = s.checkBg; check.style.borderColor = s.border; check.textContent = s.mark; }
+      var v=el.getAttribute('data-value');
+      var sel=Array.isArray(state[group])?state[group].indexOf(v)!==-1:state[group]===v;
+      el.classList.toggle('selected',sel);
+      var check=el.querySelector('[data-check]');
+      if(check){check.style.background=sel?'var(--blue)':'transparent';}
     });
   }
 
   function paintButtons(){
     document.querySelectorAll('[data-next]').forEach(function(btn){
-      var n = btn.getAttribute('data-next');
-      var g = GUARDS[n];
-      var ok = Array.isArray(state[g]) ? state[g].length > 0 : !!state[g];
-      btn.disabled = !ok;
-      btn.style.opacity = ok ? 1 : 0.5;
+      var g=GUARDS[btn.getAttribute('data-next')];
+      var ok=Array.isArray(state[g])?state[g].length>0:!!state[g];
+      btn.disabled=!ok;
     });
-    var submitBtn = document.querySelector('[data-submit]');
-    if (submitBtn){
-      var ok = step6Valid();
-      submitBtn.disabled = !ok;
-      submitBtn.style.opacity = ok ? 1 : 0.5;
-      submitBtn.style.animation = ok ? 'shimmerBtn 4s linear infinite, glowPulse 3s ease-in-out infinite' : 'none';
-    }
+    var sub=document.querySelector('[data-submit]');
+    if(sub){sub.disabled=!step6Valid();}
   }
 
   function step6Valid(){
-    return state.nameField.trim().length > 1 &&
-           state.clinicField.trim().length > 1 &&
-           state.phoneField.trim().length >= 9 &&
+    return state.nameField.trim().length>1&&
+           state.clinicField.trim().length>1&&
+           state.phoneField.trim().length>=9&&
            !!state.cityField;
   }
 
   function paintProgress(){
-    var pct = (state.submitted ? 6 : state.step) / 6 * 100;
-    var bar = document.querySelector('[data-progress]');
-    var label = document.querySelector('[data-progress-label]');
-    if (bar) bar.style.width = pct + '%';
-    if (label) label.textContent = state.submitted ? '\uD83C\uDF89 \u062A\u0645 \u0627\u0644\u0625\u0631\u0633\u0627\u0644' : '\u0627\u0644\u062E\u0637\u0648\u0629 ' + state.step + ' \u0645\u0646 6';
-  }
-
-  function scrollToForm(){
-    var panel = document.getElementById('form-panel');
-    if (panel) {
-      panel.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }
+    var pct=(state.submitted?6:state.step)/6*100;
+    var bar=document.querySelector('[data-progress]');
+    var lbl=document.querySelector('[data-progress-label]');
+    if(bar)bar.style.width=pct+'%';
+    if(lbl)lbl.textContent=state.submitted?'🎉 تم الإرسال':'الخطوة '+state.step+' من 6';
   }
 
   function goTo(step){
-    state.step = step;
+    state.step=step;
     document.querySelectorAll('[data-step]').forEach(function(el){
-      el.style.display = (el.getAttribute('data-step') == step) ? '' : 'none';
+      el.classList.toggle('active',el.getAttribute('data-step')==step);
     });
     paintProgress();
-    scrollToForm();
+    var panel=document.getElementById('form-panel');
+    if(panel)panel.scrollIntoView({behavior:'smooth',block:'start'});
   }
 
-  document.addEventListener('click', function(e){
-    var choice = e.target.closest('[data-choice]');
-    if (choice){
-      var group = choice.getAttribute('data-choice');
-      var value = choice.getAttribute('data-value');
-      if (choice.hasAttribute('data-multi')){
-        var arr = state[group];
-        var idx = arr.indexOf(value);
-        if (idx === -1) arr.push(value); else arr.splice(idx, 1);
-      } else {
-        state[group] = value;
-      }
-      paintGroup(group);
-      paintButtons();
-      return;
+  document.addEventListener('click',function(e){
+    var choice=e.target.closest('[data-choice]');
+    if(choice&&!choice.classList.contains('city-chip')){
+      var g=choice.getAttribute('data-choice'),v=choice.getAttribute('data-value');
+      if(choice.hasAttribute('data-multi')){
+        var arr=state[g],idx=arr.indexOf(v);
+        if(idx===-1)arr.push(v);else arr.splice(idx,1);
+      }else{state[g]=v;}
+      paintGroup(g);paintButtons();return;
     }
-    var next = e.target.closest('[data-next]');
-    if (next && !next.disabled){ goTo(parseInt(next.getAttribute('data-next'), 10)); return; }
-    var back = e.target.closest('[data-back]');
-    if (back){ goTo(parseInt(back.getAttribute('data-back'), 10)); return; }
-    var submit = e.target.closest('[data-submit]');
-    if (submit && !submit.disabled){ submitForm(); return; }
+    if(choice&&choice.classList.contains('city-chip')){
+      state.cityField=choice.getAttribute('data-value');
+      document.querySelectorAll('.city-chip').forEach(function(c){c.classList.remove('selected');});
+      choice.classList.add('selected');
+      paintButtons();return;
+    }
+    var next=e.target.closest('[data-next]');
+    if(next&&!next.disabled){goTo(parseInt(next.getAttribute('data-next'),10));return;}
+    var back=e.target.closest('[data-back]');
+    if(back){goTo(parseInt(back.getAttribute('data-back'),10));return;}
+    var sub=e.target.closest('[data-submit]');
+    if(sub&&!sub.disabled){submitForm();return;}
   });
 
-  document.addEventListener('input', function(e){
-    var field = e.target.getAttribute && e.target.getAttribute('data-field');
-    if (field){ state[field] = e.target.value; paintButtons(); }
+  document.addEventListener('input',function(e){
+    var f=e.target.getAttribute&&e.target.getAttribute('data-field');
+    if(f){state[f]=e.target.value;paintButtons();}
   });
 
   function submitForm(){
-    if (!step6Valid()) return;
-    state.submitted = true;
-
-    // Lead payload — ready for backend wiring (Step 4 of the plan):
-    var lead = {
-      clinicType: state.clinicType, mainService: state.mainService,
-      currentBookings: state.currentBookings, bigChallenge: state.bigChallenge,
-      adBudget: state.adBudget, name: state.nameField, clinic: state.clinicField,
-      phone: state.phoneField, city: state.cityField, extra: state.extraField,
-      submittedAt: new Date().toISOString()
-    };
-    // TODO: send `lead` to a form backend (to be connected in the next step)
-    window.__lastLead = lead;
-
-    // Track form submission in Meta Pixel
-    if(window.fbq) fbq('track', 'Lead');
-
-    // Send email notification via EmailJS
-    if (window.emailjs) {
-      emailjs.send('service_una9yo3', 'template_hru8dcd', {
-        to_email: 'ehjezlimedia@gmail.com',
-        name: state.nameField,
-        clinic: state.clinicField,
-        phone: state.phoneField,
-        city: state.cityField,
-        clinic_type: state.clinicType.join('، '),
-        main_service: state.mainService.join('، '),
-        current_bookings: state.currentBookings,
-        big_challenge: state.bigChallenge.join('، '),
-        ad_budget: state.adBudget,
-        extra: state.extraField || '—',
-        submitted_at: new Date().toLocaleString('ar-SA', {timeZone:'Asia/Riyadh'})
-      }).catch(function(err){ console.warn('EmailJS error:', err); });
+    if(!step6Valid())return;
+    state.submitted=true;
+    if(window.fbq)fbq('track','Lead');
+    if(window.emailjs){
+      emailjs.send('service_una9yo3','template_hru8dcd',{
+        to_email:'ehjezlimedia@gmail.com',
+        name:state.nameField,clinic:state.clinicField,
+        phone:state.phoneField,city:state.cityField,
+        clinic_type:state.clinicType.join('، '),
+        main_service:state.mainService.join('، '),
+        current_bookings:state.currentBookings,
+        big_challenge:state.bigChallenge.join('، '),
+        ad_budget:state.adBudget,
+        extra:state.extraField||'—',
+        submitted_at:new Date().toLocaleString('ar-SA',{timeZone:'Asia/Riyadh'})
+      }).catch(function(e){console.warn('EmailJS:',e);});
     }
-
-    var form = document.querySelector('[data-view="form"]');
-    var confirm = document.querySelector('[data-view="confirm"]');
-    if (form) form.style.display = 'none';
-    if (confirm) confirm.style.display = '';
+    document.querySelector('[data-view="form"]').style.display='none';
+    var c=document.querySelector('[data-view="confirm"]');
+    c.style.display='flex';
     paintProgress();
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    window.scrollTo({top:0,behavior:'smooth'});
   }
 })();
 </script>
